@@ -1,0 +1,1 @@
+cara mengkonfigurasi addon dan mengaktifkan developer mode
