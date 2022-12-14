@@ -1,1 +1,1 @@
-Bab 1 - Installasi Odoo 13
+Copyright (c) 2022 AMN Indonesia
