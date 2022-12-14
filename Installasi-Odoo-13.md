@@ -1,0 +1,1 @@
+penjelasan step by step installasi odoo 13 pada sistem operasi windows
