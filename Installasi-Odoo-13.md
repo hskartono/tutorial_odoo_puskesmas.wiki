@@ -53,9 +53,9 @@ net stop odoo-server-13.0 && net start odoo-server-13.0
 
 ![image](https://user-images.githubusercontent.com/17846575/207558569-981eb92a-74da-4075-a95c-e8eb12eddca0.png)
 
-## Mengaktifkan Debug Mode
-Agar kita dapat menginstall aplikasi yang kita buat ke dalam odoo, maka perlu mengaktifkan debug mode pada aplikasi odoo.
-Menu untuk mengaktifkan debug mode ini ada di dalam setting, tetapi menu setting ini tidak akan muncul sebelum kita menginstall salah satu aplikasi. Untuk saat ini, kita install terlebih dahulu module Product & Pricelists.
+## Mengaktifkan Developer Mode
+Agar kita dapat menginstall aplikasi yang kita buat ke dalam odoo, maka perlu mengaktifkan developer mode pada aplikasi odoo.
+Menu untuk mengaktifkan developer mode ini ada di dalam menu setting, tetapi menu setting ini tidak akan muncul sebelum kita menginstall salah satu aplikasi. Untuk saat ini, kita install terlebih dahulu module Product & Pricelists.
 
 Pada search bar ketikan `product` kemudian hilangkan filter App, maka di daftar aplikasi akan muncul modul `Product & Pricelists`.
 
@@ -63,7 +63,7 @@ Pada search bar ketikan `product` kemudian hilangkan filter App, maka di daftar 
 
 Klik Install untuk menginstall module product & price lists.
 
-Setelah proses installasi selesai, klik pada menu kemudian pilih `Settings`. Akan muncul `General Settings`, scroll ke bawah hingga ke bagian `Developer Tools`. Klik pada link `Activate the developer mode` untuk mengaktifkan debug mode.
+Setelah proses installasi selesai, klik pada menu kemudian pilih `Settings`. Akan muncul `General Settings`, scroll ke bawah hingga ke bagian `Developer Tools`. Klik pada link `Activate the developer mode` untuk mengaktifkan developer mode.
 
 ![image](https://user-images.githubusercontent.com/17846575/207560594-457d8e00-5e14-4314-a22f-724a126f67d3.png)
 
