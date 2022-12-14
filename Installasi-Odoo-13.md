@@ -1,5 +1,3 @@
-# Installasi Odoo 13 Pada Windows 10
-
 Pada bab ini, akan dibahas langkah demi langkah untuk menginstall odoo 13 pada sistem operasi windows 10. Kita akan menggunakan odoo installer agar prosesnya lebih mudah dan cepat. Di bab ini juga akan dibahas cara mengaktifkan developer mode agar aplikasi odoo kita bisa digunakan untuk mengembangkan aplikasi baru yang bisa di install di odoo.
 
 ## Download Installer
